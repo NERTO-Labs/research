@@ -19,7 +19,7 @@ Thank you for your interest in NERTO Labs research. This repository is maintaine
 
 ## What must never be committed
 
-Credentials, private keys or tokens; private IP addresses, hostnames or device identifiers; personal data; employer or third-party confidential material; model weights or other large binaries; restricted datasets. Publish reviewed manifests instead (see [model manifest standard](infrastructure/MODEL_MANIFEST.md)).
+Credentials, private keys or tokens; private IP addresses, hostnames or device identifiers; personal data; employer or third-party confidential material; model weights or other large binaries; restricted datasets. Publish reviewed manifests instead (see [model manifest standard](infrastructure/MODEL_MANIFEST.md)). Keep local-only material in a `private/` folder at the repository root, which Git ignores.
 
 ## Licensing
 
