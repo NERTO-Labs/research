@@ -1,0 +1,20 @@
+# Model weights and large binary artifacts: keep out of public Git (METHODOLOGY.md §10);
+# publish reviewed manifests instead (infrastructure/MODEL_MANIFEST.md).
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# Secrets and local environment files: never commit (METHODOLOGY.md §10, AGENTS.md).
+.env
+.env.*
+*.pem
+*.key
+
+# Operating-system clutter.
+.DS_Store
+Thumbs.db
