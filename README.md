@@ -87,7 +87,7 @@ No funding, grant application or award is claimed in this repository.
 - [Infrastructure inventory](infrastructure/INFRASTRUCTURE.md), [model manifest standard](infrastructure/MODEL_MANIFEST.md), [research log (December 2026)](research-log/2026-12.md), [research notes](research-notes/README.md) and [reference discovery plan](references/README.md).
 - [Experiments](experiments/README.md), [benchmarks](benchmarks/README.md), [results](results/README.md) and [publications](publications/README.md).
 - Templates: [research proposal](templates/research-proposal.md), [experiment](templates/experiment.md), [literature review](templates/literature-review.md), [research log](templates/research-log.md) and [research report](templates/research-report.md).
-- [Agent instructions](AGENTS.md) and [publication checklist](governance/PUBLICATION_CHECKLIST.md).
+- [Agent instructions](AGENTS.md), [publication checklist](governance/PUBLICATION_CHECKLIST.md) and [contributing guidelines](CONTRIBUTING.md).
 
 ## Status and licensing
 
