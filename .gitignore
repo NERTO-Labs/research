@@ -1,3 +1,7 @@
+# Local-only material (private notes, funder planning, raw outputs, drafts):
+# everything under private/ stays on this machine and is never committed.
+/private/
+
 # Model weights and large binary artifacts: keep out of public Git (METHODOLOGY.md §10);
 # publish reviewed manifests instead (infrastructure/MODEL_MANIFEST.md).
 *.gguf
