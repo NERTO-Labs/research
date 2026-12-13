@@ -10,6 +10,8 @@ permissions:
 
 jobs:
   validate:
+    # The job name `validate-docs` is the required status check (GitHub Actions)
+    # in ruleset main-protection. Do not rename it.
     name: validate-docs
     runs-on: ubuntu-latest
     timeout-minutes: 5

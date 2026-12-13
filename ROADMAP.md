@@ -1,14 +1,14 @@
 # Initial 90-day roadmap
 
-Relative to researcher approval of this plan; dates and milestones are targets, not completed work.
+Approved by the researcher on 2026-12-13, which is Day 1. Dates and milestones are targets, not completed work.
 
-| Period | Work | Acceptance criteria |
-|---|---|---|
-| Days 1–14 | Review repository, verify inventory, scope RP-001, begin literature search | Reviewed docs; actual GPU memory, OS and storage measured; annotated sources and an explicit gap statement, or a documented finding that no gap was established |
-| Days 15–30 | Build minimal baseline harness and run exploratory trials | One pinned small model, one fixed task set, one run manifest, raw logs and repeatable measurement procedure |
-| Days 31–45 | Freeze confirmatory protocol, check power and resource constraints, optionally prepare a funding application | Reviewed protocol with baseline and thresholds; if pursued, quotes and eligible costs checked outside the public repository; no unsupported claims |
-| Days 46–70 | Implement resource-aware policy, execute paired tests and ablations | Logged runs including failures; no final-set tuning; analysis script and uncertainty estimates |
-| Days 71–90 | Evaluate results and prepare report | Reproduction instructions; claims tied to evidence; limitations; publication review |
+| Period | Target dates | Work | Acceptance criteria |
+|---|---|---|---|
+| Days 1–14 | 2026-12-13 to 2026-12-26 | Review repository, verify inventory, scope RP-001, begin literature search | Reviewed docs; actual GPU memory, OS and storage measured; annotated sources and an explicit gap statement, or a documented finding that no gap was established |
+| Days 15–30 | 2026-12-27 to 2027-01-11 | Build minimal baseline harness and run exploratory trials | One pinned small model, one fixed task set, one run manifest, raw logs and repeatable measurement procedure |
+| Days 31–45 | 2027-01-12 to 2027-01-26 | Freeze confirmatory protocol, check power and resource constraints, optionally prepare a funding application | Reviewed protocol with baseline and thresholds; if pursued, quotes and eligible costs checked outside the public repository; no unsupported claims |
+| Days 46–70 | 2027-01-27 to 2027-02-20 | Implement resource-aware policy, execute paired tests and ablations | Logged runs including failures; no final-set tuning; analysis script and uncertainty estimates |
+| Days 71–90 | 2027-02-21 to 2027-03-12 | Evaluate results and prepare report | Reproduction instructions; claims tied to evidence; limitations; publication review |
 
 ## Decision gates
 
