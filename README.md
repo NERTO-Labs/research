@@ -1,4 +1,3 @@
-
 # NERTO Labs — Research
 
 **Frontiers, Engineered.**
@@ -8,13 +7,28 @@ repository of NERTO Labs, an independent research
 and engineering initiative investigating artificial
 intelligence, neurotechnology, and advanced
 computing systems.
-It does not imply university affiliation, peer review, funding or a separate legal entity.
+
+Every change is tracked in Git history. Raw data and private notes stay out of the repository. When a public claim depends on them, it points to a reviewed manifest.
+
+This repository does not imply university affiliation, peer review, funding or a separate legal entity.
+
+## Purpose
+
+Advance humanity through intelligence.
 
 ## Research Mission
 
-Investigate fundamental technological limitations
-and develop experimentally validated solutions
-that advance human and artificial intelligence.
+To investigate the fundamental principles and limitations of biological and artificial intelligence, and develop scientifically validated technologies that expand human capabilities while preserving individual sovereignty over intelligence.
+
+## Research Vision
+
+A future in which humanity transcends existing cognitive and technological limitations through the responsible advancement and integration of biological and artificial intelligence, where individuals retain sovereignty over their own intelligence and its enhancement.
+
+## Research Philosophy
+
+Discover through science.\
+Validate through experimentation.\
+Advance through engineering.
 
 ## Research Programs
 
@@ -27,6 +41,13 @@ that advance human and artificial intelligence.
 
 ## Initial Research Projects
 
+| ID | Project | Program | Status | Evidence | Maturity | Released report |
+|---|---|---|---|---|---|---|
+| [NERTO-RP-001](proposals/NERTO-RP-001.md) | Hardware-efficient sovereign AI systems | AI-SYS (proposed) | Proposal development | E1 | RML-0 | None |
+| [NERTO-RP-002](proposals/NERTO-RP-002.md) | Human-inspired memory architectures for LLMs | COG-ARCH (proposed) | Exploratory | E0 | RML-0 | None |
+
+Program assignments are still provisional. The Evidence and Maturity labels are explained [below](#how-to-read-status-labels).
+
 ### NERTO-RP-001
 [Hardware-Efficient Sovereign AI Systems](proposals/NERTO-RP-001.md)
 
@@ -36,7 +57,7 @@ hardware through inference optimization,
 intelligent resource allocation, and
 multi-agent orchestration.
 
-Initial scope (see proposal): inference only, starting with small open-weight text models and two model roles; agent orchestration is a later research direction (see [research agenda](RESEARCH_AGENDA.md)).
+The first phase covers inference only, with small open-weight text models in two roles. Agent orchestration comes later (see the [research agenda](RESEARCH_AGENDA.md)).
 
 Status: Proposal development.
 
@@ -48,9 +69,18 @@ human cognition and exceptional memory performance
 can improve artificial intelligence memory,
 retrieval, and reasoning.
 
-Initial scope (see proposal): retrieval and task completion in long-context LLM workflows under a fixed context-token budget; no human-subject experiments; planned to start after the NERTO-RP-001 baseline pipeline is reliable, or earlier only if scope and resources are approved.
+The first phase looks at retrieval and task completion in long-context LLM workflows with a fixed token budget. It involves no human subjects. Work starts once the NERTO-RP-001 baseline pipeline is reliable.
 
 Status: Exploratory.
+
+## How to read status labels
+
+Each project carries two internal labels. They are not certifications and they don't say whether a result is correct.
+
+- **Evidence (E0–E5)** is how strong the evidence behind a claim is, from E0 (an untested idea) to E5 (independently reproduced). See [evidence levels](METHODOLOGY.md#5-evidence-levels).
+- **Maturity (RML-0 to RML-8)** is how far a project has progressed, from RML-0 (an idea) to RML-8 (independently reproduced). See [research maturity](METHODOLOGY.md#6-research-maturity-levels).
+
+Neither label means peer review. Nothing here has been peer reviewed yet; when a report is released, [publications](publications/README.md) records whether it is a technical report, a preprint or a peer-reviewed paper.
 
 ## Research Standards
 
@@ -73,6 +103,8 @@ software implementations, benchmark results,
 and publications will be released as the
 research progresses.
 
+Nothing has been released yet. Reports will be listed in [publications](publications/README.md).
+
 ## Funding and Collaboration
 
 NERTO Labs is open to independent research
@@ -83,20 +115,22 @@ No funding, grant application or award is claimed in this repository.
 
 ## Start here
 
-- [Scientific methodology](METHODOLOGY.md), [research principles](PRINCIPLES.md), [research agenda](RESEARCH_AGENDA.md) and [roadmap](ROADMAP.md).
-- [Infrastructure inventory](infrastructure/INFRASTRUCTURE.md), [model manifest standard](infrastructure/MODEL_MANIFEST.md), [research log (December 2026)](research-log/2026-12.md), [research notes](research-notes/README.md) and [reference discovery plan](references/README.md).
-- [Experiments](experiments/README.md), [benchmarks](benchmarks/README.md), [results](results/README.md) and [publications](publications/README.md).
+- Plans: [research agenda](RESEARCH_AGENDA.md), [roadmap](ROADMAP.md), proposals [NERTO-RP-001](proposals/NERTO-RP-001.md) and [NERTO-RP-002](proposals/NERTO-RP-002.md), [research log (December 2026)](research-log/2026-12.md), [research notes](research-notes/README.md) and [reference discovery plan](references/README.md).
+- Methods: [scientific methodology](METHODOLOGY.md), [research principles](PRINCIPLES.md) and [experiments](experiments/README.md).
 - Templates: [research proposal](templates/research-proposal.md), [experiment](templates/experiment.md), [literature review](templates/literature-review.md), [research log](templates/research-log.md) and [research report](templates/research-report.md).
-- [Agent instructions](AGENTS.md), [publication checklist](governance/PUBLICATION_CHECKLIST.md) and [contributing guidelines](CONTRIBUTING.md).
+- Reproducibility: [infrastructure inventory](infrastructure/INFRASTRUCTURE.md), [model manifest standard](infrastructure/MODEL_MANIFEST.md), [benchmarks](benchmarks/README.md) and [results](results/README.md).
+- Outputs: [publications](publications/README.md).
+- Contributing: [contributing guidelines](CONTRIBUTING.md), [publication checklist](governance/PUBLICATION_CHECKLIST.md) and [agent instructions](AGENTS.md).
 
 ## Status and licensing
 
-No experimental results or peer-reviewed papers are claimed by this repository. Research plans may change in response to evidence. Licensing must be reviewed per artifact; public visibility alone does not grant permission to reuse code, model weights or datasets. No software license has been selected for this repository yet.
+There are no experimental results or peer-reviewed papers yet, and plans may change as evidence comes in.
+
+No license has been chosen yet, so [default copyright applies](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository), apart from the limited rights [GitHub's Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content) give other users to view and fork public repositories. Models, datasets and other third-party work linked from here keep their own licenses.
 
 ## Links
 
-- [NERTO Labs](https://nertolabs.com)
-- [NERTO](https://nerto.ai)
+- [NERTO Labs](https://nertolabs.com) (under development)
 - [GitHub Organization](https://github.com/NERTO-Labs)
 
 Domain ownership was reported by the researcher; website availability and operational status are not verified here.
