@@ -32,3 +32,19 @@ nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
 ```
 
 The last command applies only where NVIDIA drivers are available. WSL memory limits may differ from host RAM. Verify archive integrity from its directory with `sha256sum -c SHA256SUMS` if its entries are relative and safe. Record actual command outputs privately, date and checks performed. Verify a separate backup and restore test before relying on the archive. Do not confuse disk capacity with RAM or VRAM.
+
+## Verification status
+
+As of 2026-12-20, no verification results have been recorded for this inventory. The approved roadmap's Days 1–14 inventory verification and, if approved, workstreams WP-01, WP-02, WP-03 and WP-06 of the proposed [NERTO-RP-000](../proposals/NERTO-RP-000.md) would fill in this table, with sanitized results only. Raw outputs stay private, following that proposal's [diagnostic-information rule](../proposals/NERTO-RP-000.md#resources-and-risk).
+
+| Capability | Status | Evidence | Proposed workstream |
+|---|---|---|---|
+| CPU, RAM, GPU model and OS | Reported, not verified | Researcher conversations (inventory table above) | WP-01 |
+| Usable VRAM, storage, drivers and runtimes | Not assessed | None | WP-01 |
+| Thermal limits, power draw and stability under sustained load | Not assessed | None | WP-01 |
+| Virtualization support; container, VM and microVM isolation | Not assessed | None | WP-02 |
+| Host security (Secure Boot, TPM, disk encryption) | Not assessed; detailed results stay private unless a sanitized summary is approved | None | WP-02 |
+| Local inference | One model transfer reported; loading and inference not verified | [Model manifest standard](MODEL_MANIFEST.md) | WP-03 |
+| Parameter-efficient training (for example LoRA) | Not assessed | None | WP-06 |
+
+WP-02 would cover the development laptop only. The archive node and network devices stay out of its scope unless the researcher approves otherwise.
