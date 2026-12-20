@@ -43,10 +43,26 @@ Advance through engineering.
 
 | ID | Project | Program | Status | Evidence | Maturity | Released report |
 |---|---|---|---|---|---|---|
+| [NERTO-RP-000](proposals/NERTO-RP-000.md) | Foundations of sovereign intelligence systems | AI-SYS (proposed) | Draft proposal | E0 | RML-0 | None |
 | [NERTO-RP-001](proposals/NERTO-RP-001.md) | Hardware-efficient sovereign AI systems | AI-SYS (proposed) | Proposal development | E1 | RML-0 | None |
 | [NERTO-RP-002](proposals/NERTO-RP-002.md) | Human-inspired memory architectures for LLMs | COG-ARCH (proposed) | Exploratory | E0 | RML-0 | None |
 
 Program assignments are still provisional. The Evidence and Maturity labels are explained [below](#how-to-read-status-labels).
+
+### NERTO-RP-000
+[Foundations of Sovereign Intelligence Systems](proposals/NERTO-RP-000.md)
+
+Proposing the shared research infrastructure
+that later projects would use: verified local
+hardware, execution isolation, local inference,
+deterministic evaluation, multi-model
+orchestration, bounded model adaptation under
+human-approved protocols, reproducibility records
+and human governance.
+
+It is an infrastructure proposal, not a finding. No capability is claimed until it has been verified, and NERTO-RP-001 keeps its inference-only scope.
+
+Status: Draft proposal; formal registration pending researcher approval.
 
 ### NERTO-RP-001
 [Hardware-Efficient Sovereign AI Systems](proposals/NERTO-RP-001.md)
@@ -115,7 +131,7 @@ No funding, grant application or award is claimed in this repository.
 
 ## Start here
 
-- Plans: [research agenda](RESEARCH_AGENDA.md), [roadmap](ROADMAP.md), proposals [NERTO-RP-001](proposals/NERTO-RP-001.md) and [NERTO-RP-002](proposals/NERTO-RP-002.md), [research log (December 2026)](research-log/2026-12.md), [research notes](research-notes/README.md) and [reference discovery plan](references/README.md).
+- Plans: [research agenda](RESEARCH_AGENDA.md), [roadmap](ROADMAP.md), proposals [NERTO-RP-000](proposals/NERTO-RP-000.md), [NERTO-RP-001](proposals/NERTO-RP-001.md) and [NERTO-RP-002](proposals/NERTO-RP-002.md), [research log (December 2026)](research-log/2026-12.md), [research notes](research-notes/README.md) and [reference discovery plan](references/README.md).
 - Methods: [scientific methodology](METHODOLOGY.md), [research principles](PRINCIPLES.md) and [experiments](experiments/README.md).
 - Templates: [research proposal](templates/research-proposal.md), [experiment](templates/experiment.md), [literature review](templates/literature-review.md), [research log](templates/research-log.md) and [research report](templates/research-report.md).
 - Reproducibility: [infrastructure inventory](infrastructure/INFRASTRUCTURE.md), [model manifest standard](infrastructure/MODEL_MANIFEST.md), [benchmarks](benchmarks/README.md) and [results](results/README.md).
